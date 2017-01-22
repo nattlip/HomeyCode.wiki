@@ -1,0 +1,1 @@
+app.js is a file you could use to put some program in a lot of apps dont . but still have to initated during app start.
