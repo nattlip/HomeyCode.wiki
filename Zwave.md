@@ -6,7 +6,7 @@ Caseda made a nice command reference for a lot of Zwave devices
 
 [Caseda's Zwave cheatlist](https://github.com/caseda/homey_zw-ccl)
 
-## Get Settings of Zwave device
+### Get Settings of Zwave device
 
 [settings code ](https://github.com/nattlip/HomeyCode/blob/master/ZwaveGetSettingsFromZwaveDevice.js)
 
