@@ -5,3 +5,7 @@ to write a zwave app use the Zwave drver for Homey zwave apps.
 Caseda made a nice command reference for a lot of Zwave devices
 
 [Caseda's Zwave cheatlist](https://github.com/caseda/homey_zw-ccl)
+
+## Get Settings of Zwave device
+
+
